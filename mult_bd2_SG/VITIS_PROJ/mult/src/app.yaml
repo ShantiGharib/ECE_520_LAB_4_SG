@@ -1,0 +1,3 @@
+domain_path: E:\Vivado\Projects\ECE_520_LAB_4-master\mult_bd2_SG\VITIS_PROJ\platform\export\platform\sw\standalone_ps7_cortexa9_0
+app_src_dir: E:\Vivado\Xilinx\Vitis\2023.2\data\embeddedsw\lib\sw_apps\hello_world
+template: hello_world

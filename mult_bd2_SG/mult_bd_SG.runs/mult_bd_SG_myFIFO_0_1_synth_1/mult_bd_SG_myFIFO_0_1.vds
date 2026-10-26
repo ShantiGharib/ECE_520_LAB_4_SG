@@ -1,0 +1,304 @@
+#-----------------------------------------------------------
+# Vivado v2023.2.2 (64-bit)
+# SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
+# IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
+# SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
+# Start of session at: Mon Oct 26 11:14:30 2026
+# Process ID: 8256
+# Current directory: E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.runs/mult_bd_SG_myFIFO_0_1_synth_1
+# Command line: vivado.exe -log mult_bd_SG_myFIFO_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mult_bd_SG_myFIFO_0_1.tcl
+# Log file: E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.runs/mult_bd_SG_myFIFO_0_1_synth_1/mult_bd_SG_myFIFO_0_1.vds
+# Journal file: E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.runs/mult_bd_SG_myFIFO_0_1_synth_1\vivado.jou
+# Running On: Shanti_Desktop, OS: Windows, CPU Frequency: 3696 MHz, CPU Physical cores: 10, Host memory: 102943 MB
+#-----------------------------------------------------------
+source mult_bd_SG_myFIFO_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 486.715 ; gain = 184.227
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/Vivado/Projects/ECE_520_LAB_4-master/ip_repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/Vivado/Projects/ShantiGharib/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Vivado/Xilinx/Vivado/2023.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: mult_bd_SG_myFIFO_0_1
+Command: synth_design -top mult_bd_SG_myFIFO_0_1 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 21348
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1359.211 ; gain = 439.703
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'mult_bd_SG_myFIFO_0_1' [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ip/mult_bd_SG_myFIFO_0_1/synth/mult_bd_SG_myFIFO_0_1.vhd:82]
+	Parameter C_S00_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S00_AXI_ADDR_WIDTH bound to: 6 - type: integer 
+	Parameter WIDTH bound to: 16 - type: integer 
+	Parameter DEPTH bound to: 32 - type: integer 
+	Parameter ALMOST_EMPTY_THRESHOLD bound to: 8 - type: integer 
+	Parameter ALMOST_FULL_THRESHOLD bound to: 24 - type: integer 
+	Parameter READ_LATENCY bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'myFIFO_v1_0' declared at 'e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0.vhd:5' bound to instance 'U0' of component 'myFIFO_v1_0' [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ip/mult_bd_SG_myFIFO_0_1/synth/mult_bd_SG_myFIFO_0_1.vhd:153]
+INFO: [Synth 8-638] synthesizing module 'myFIFO_v1_0' [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0.vhd:53]
+INFO: [Synth 8-638] synthesizing module 'myFIFO_v1_0_S00_AXI' [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:90]
+INFO: [Synth 8-226] default block is never used [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:267]
+INFO: [Synth 8-226] default block is never used [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:523]
+INFO: [Synth 8-638] synthesizing module 'fifo' [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/fifo.vhd:62]
+INFO: [Synth 8-256] done synthesizing module 'fifo' (0#1) [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/fifo.vhd:62]
+INFO: [Synth 8-256] done synthesizing module 'myFIFO_v1_0_S00_AXI' (0#1) [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:90]
+INFO: [Synth 8-256] done synthesizing module 'myFIFO_v1_0' (0#1) [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'mult_bd_SG_myFIFO_0_1' (0#1) [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ip/mult_bd_SG_myFIFO_0_1/synth/mult_bd_SG_myFIFO_0_1.vhd:82]
+WARNING: [Synth 8-6014] Unused sequential element DATA_COUNT_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/fifo.vhd:126]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg4_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:252]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg5_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:253]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg6_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:254]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg7_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:255]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg8_reg was removed.  [e:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.gen/sources_1/bd/mult_bd_SG/ipshared/705e/hdl/myFIFO_v1_0_S00_AXI.vhd:256]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module myFIFO_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.102 ; gain = 559.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.102 ; gain = 559.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1479.102 ; gain = 559.594
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1479.102 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1487.555 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1489.039 ; gain = 1.484
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 3     
++---Registers : 
+	               32 Bit    Registers := 9     
+	               16 Bit    Registers := 3     
+	                6 Bit    Registers := 3     
+	                5 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 15    
++---RAMs : 
+	              512 Bit	(32 X 16 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 7     
+	  16 Input   32 Bit        Muxes := 7     
+	   2 Input   16 Bit        Muxes := 6     
+	   4 Input   16 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 21    
+	   4 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module mult_bd_SG_myFIFO_0_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+|Module Name           | RTL Object                                         | Inference | Size (Depth x Width) | Primitives  | 
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+|mult_bd_SG_myFIFO_0_1 | U0/myFIFO_v1_0_S00_AXI_inst/fifo_inst/FIFO_RAM_reg | Implied   | 32 x 16              | RAM32M x 3  | 
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1489.039 ; gain = 569.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+|Module Name           | RTL Object                                         | Inference | Size (Depth x Width) | Primitives  | 
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+|mult_bd_SG_myFIFO_0_1 | U0/myFIFO_v1_0_S00_AXI_inst/fifo_inst/FIFO_RAM_reg | Implied   | 32 x 16              | RAM32M x 3  | 
++----------------------+----------------------------------------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |LUT1   |     3|
+|2     |LUT2   |     9|
+|3     |LUT3   |     6|
+|4     |LUT4   |    28|
+|5     |LUT5   |    47|
+|6     |LUT6   |   108|
+|7     |MUXF7  |    10|
+|8     |RAM32M |     3|
+|9     |FDRE   |   337|
+|10    |FDSE   |     6|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1495.203 ; gain = 575.695
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:23 . Memory (MB): peak = 1495.203 ; gain = 565.758
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1495.203 ; gain = 575.695
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1503.035 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1507.691 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 3 instances
+
+Synth Design complete | Checksum: cc465681
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 19 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 1507.691 ; gain = 1007.387
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1507.691 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.runs/mult_bd_SG_myFIFO_0_1_synth_1/mult_bd_SG_myFIFO_0_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP mult_bd_SG_myFIFO_0_1, cache-ID = af41ebcb7875263b
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1507.691 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/mult_bd_SG.runs/mult_bd_SG_myFIFO_0_1_synth_1/mult_bd_SG_myFIFO_0_1.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file mult_bd_SG_myFIFO_0_1_utilization_synth.rpt -pb mult_bd_SG_myFIFO_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 26 11:15:07 2026...

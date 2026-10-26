@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/fsbl_handoff.S
+

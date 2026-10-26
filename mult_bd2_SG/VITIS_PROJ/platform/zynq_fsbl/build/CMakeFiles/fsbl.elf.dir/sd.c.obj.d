@@ -1,0 +1,12 @@
+CMakeFiles/fsbl.elf.dir/sd.c.obj: \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/sd.c \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/fsbl.h \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/pcap.h \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/fsbl_debug.h \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/ps7_init.h \
+ E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/sd.h
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/fsbl.h:
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/pcap.h:
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/fsbl_debug.h:
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/ps7_init.h:
+E:/Vivado/Projects/ECE_520_LAB_4-master/mult_bd2_SG/VITIS_PROJ/platform/zynq_fsbl/sd.h:

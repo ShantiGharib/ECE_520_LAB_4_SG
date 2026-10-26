@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ECE_520_Lab4_CustomAXIPeripheral.srcs/sources_1/new/multiplier_16bit.v" \
+"../../../sources_1/new/multiplier_16bit_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
